@@ -1,0 +1,8 @@
+# Built or copied on your own computer
+launcher/build/
+launcher/assets/*.ttf
+
+# Never publish: the signing key, and anything about your own TV
+*.jks
+state/
+scripts/tv.env

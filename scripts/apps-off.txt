@@ -1,0 +1,30 @@
+# What turn-off.sh turns off: batch number, then package. Tested only on TCL firmware V8-R51MT05-LF1V652 (Android 11).
+# 1: tracking and promos
+1 com.tcl.bi
+1 com.tcl.dashboard
+1 com.tcl.esticker
+1 com.tcl.partnercustomizer
+1 com.tcl.overseasappshow
+1 com.tcl.logkit
+1 com.google.android.partnersetup
+1 com.google.android.feedback
+1 com.google.android.onetimeinitializer
+# 2: TCL content and extras
+2 com.tcl.ttvs                     # logs every switch between apps
+2 com.tcl.channelplus
+2 com.tcl.waterfall.overseas
+2 com.tcl.tv.tclhome_passive
+2 com.tcl.useragreement
+2 com.tcl.guard
+2 com.tcl.ocean.instructions
+2 com.tcl.hearaid
+2 com.tcl.ui_mediaCenter           # USB media player
+2 com.google.android.apps.nbu.smartconnect.tv
+2 com.google.android.syncadapters.calendar
+2 com.google.android.marvin.talkback # screen reader: keep it if anyone needs it
+# 3: apps
+3 com.amazon.amazonvideo.livingroom # Prime Video
+3 android.autoinstalls.config.google.gtvpai # installs partner apps on its own
+# 4: the Google TV home screen, last
+4 com.google.android.tungsten.setupwraith
+4 com.google.android.apps.tv.launcherx
